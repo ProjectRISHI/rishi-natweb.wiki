@@ -1,0 +1,1 @@
+![](http://s3.projectrishi.org/img/logos/logoweb.png)
