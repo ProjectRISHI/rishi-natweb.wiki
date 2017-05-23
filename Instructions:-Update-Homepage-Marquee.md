@@ -9,5 +9,9 @@ Click [Here](https://docs.google.com/spreadsheets/d/1qDYk6lPSI2byMPr85s7YA7kbslt
 ### 2. Use the Following Schema to Update
 
 | marquee_order   | marquee_content  | click_here_link  |
-| :-------------: |:----------------:| :----------------:|
+| :-------------: |:----------------:| :---------------:|
 | 1               | Latest Update    | Link for CTA     |
+
+### 3. Review
+
+Refresh the Website to check if the announcements have been published.
