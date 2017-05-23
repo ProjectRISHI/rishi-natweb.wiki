@@ -17,8 +17,8 @@ Click [Here](https://docs.google.com/spreadsheets/d/1qDYk6lPSI2byMPr85s7YA7kbslt
 * HashTag: Contact National Team to obtain your hashtag
 * Status: Contact the Director of Chapter Development to obtain the status, DOCD may update this without notice.
 
-| Chapter | Seal | Contact | DueDate | ApplicationLink | Hashtag | Status
-| :---------: |:-------------:| :---------:| :---------: |:---------:| :------:| :------:|
+| Chapter | Seal | Contact | DueDate | ApplicationLink | Hashtag | Status |
+| :-----: |:----:| :------:| :-----: |:---------------:| :------:| :----:|
 | Chapter | Link for Seal | chapter@projectrishi.org | January 1 | GoogleFormLink | #Chapter | Active,Pre-Interim,Interim | 
 
 ### 3. Review
