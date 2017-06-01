@@ -11,7 +11,7 @@ Click [Here](https://docs.google.com/spreadsheets/d/1qDYk6lPSI2byMPr85s7YA7kbslt
 ### 2. Schema
 * Chapter: Chapter Name [Use Full Name] i.e. UCI --> University of California, Irvine
 * Seal: Send official seal to the RISHI National Member to obtain the Link
-* Contact: <chaptername>@projectrishi.org
+* Contact: chaptername@projectrishi.org
 * DueDate: Enter the due date of the General Member Application [January 1], default this to *TBA* when inactive
 * ApplicationLink: Link to Google Form, default this to *TBA* when inactive.
 * HashTag: Contact National Team to obtain your hashtag
