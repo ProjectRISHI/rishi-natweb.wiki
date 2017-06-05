@@ -19,7 +19,8 @@ Click [Here](https://docs.google.com/spreadsheets/d/1qDYk6lPSI2byMPr85s7YA7kbslt
 2. Size: <1.5MB
 3. Format: PNG
 4. Tools: www.tinypng.com, http://www140.lunapic.com/, Photoshop
-5. Default Picture (If pic not available): https://image.freepik.com/free-icon/user-male-shape-in-a-circle--ios-7-interface-symbol_318-35357.png 
+5. Default Picture (If pic not available): https://image.freepik.com/free-icon/user-male-shape-in-a-circle--ios-7-interface-symbol_318-35357.png
+6. Submit Pictures to asinghal@projectrishi.org, chapters please send a zip file. 
 
 
 ### 3. Review
