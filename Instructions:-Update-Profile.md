@@ -11,7 +11,10 @@ Click [Here](https://docs.google.com/spreadsheets/d/1qDYk6lPSI2byMPr85s7YA7kbslt
 
 | full_name | position | email | photo_link |
 | :-------: | :------: | :---: | :---------:|
-|           |          |       |            |
+| First_Name Last_Name | President | name@university.com | s3Link |
+
+Photo Guidelines:
+
 
 ### 3. Review
 
