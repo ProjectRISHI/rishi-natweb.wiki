@@ -13,7 +13,13 @@ Click [Here](https://docs.google.com/spreadsheets/d/1qDYk6lPSI2byMPr85s7YA7kbslt
 | :-------: | :------: | :---: | :---------:|
 | First_Name Last_Name | President | name@university.com | s3Link |
 
-Photo Guidelines:
+**Photo Guidelines:**
+
+1. Dimensions: 800px x 800px
+2. Size: <1.5MB
+3. Format: PNG
+4. Tools: www.tinypng.com, http://www140.lunapic.com/, Photoshop
+5. Example: http://s3.projectrishi.org/img/chapters/ucb/ucb_anish.png
 
 
 ### 3. Review
